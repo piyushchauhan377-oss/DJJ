@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rose Day Special</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ffe4ec, #ffeef5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.phone {
+  width: 375px;
+  background: #ffffff;
+  border-radius: 30px;
+  border: 8px solid #000;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+.header {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.page {
+  padding: 30px 20px;
+  text-align: center;
+  display: none;
+  animation: fade 0.4s ease-in-out;
+}
+
+.page.active {
+  display: block;
+}
+
+h1, h2 {
+  color: #e11d48;
+}
+
+button {
+  margin-top: 15px;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  border-radius: 15px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.pink { background: #ec4899; color: white; }
+.gray { background: #9ca3af; color: white; }
+.rose { background: #f43f5e; color: white; }
+
+.image-space {
+  width: 180px;
+  height: 180px;
+  margin: 20px auto;
+  border-radius: 20px;
+  border: 3px dashed #e11d48;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: #e11d48;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="phone">
+  <div class="header">Rose Day Special 💖</div>
+
+  <!-- Page 1 -->
+  <div id="page1" class="page active">
+    <h1>HAPPY ROSE DAY DHOKLE!!🌹💗</h1>
+    <p>
+      gulaab wali shayari kuch likhunga toh fir gaali degi...<br>
+      aur subah mood dekhke actual rose dete toh chaku ghop hi deti..<br><br>
+      But....but...but.....<br>
+      <strong style="color:#e11d48;">You are my phool ....fooll!!!!</strong>
+    </p>
+    <button class="pink" onclick="showPage(2)">Here is something for my ziddi phool</button>
+  </div>
+
+  <!-- Page 2 -->
+  <div id="page2" class="page">
+    <h2>So here is a gobhi ka phool for my phool 🥦😂</h2>
+    <img src="cauliflower.jpg" alt="Cute Image" style="width:180px; height:180px; object-fit:cover; border-radius:20px; margin:20px auto; display:block;">
+
+      gobhi ka phool mubarak hooo😌
+    </div>
+    <p>Ek rose free, par attitude extra.</p>
+    <button class="gray" onclick="showPage(1)">⬅️ Back</button>
+    <button class="pink" onclick="showPage(3)">Idhar click kar oyeee</button>
+  </div>
+
+  <!-- Page 3 -->
+  <div id="page3" class="page">
+    <h2>For My Ziddi Phool 💞...Sach bolu toh rose dene ka risk nahi le sakta...
+Par tum ho toh har din Rose Day hai.
+
+Drama alag hai…
+Par pyaar solid hai. ❤️</h2>
+    <img src="us.jpg" alt="Cute Image" style="width:180px; height:180px; object-fit:cover; border-radius:20px; margin:20px auto; display:block;">
+
+      ziddi, pagal, gadha (not me obviously), that's us...Happy Rose Day!💞
+    </div>
+    <button class="rose" onclick="showPage(1)">Start Again</button>
+  </div>
+</div>
+
+<script>
+function showPage(num) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('page' + num).classList.add('active');
+}
+</script>
+
+</body>
+</html>
